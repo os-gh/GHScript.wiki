@@ -1,0 +1,1 @@
+<div align=center><a href=https://github.com/os-gh/osgh/wiki>OS-GH wiki</a</div>
